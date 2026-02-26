@@ -1,0 +1,12 @@
+/*
+includeBuild('/Users/afalls/code/twilio-video-android') {
+    dependencySubstitution {
+        substitute module('com.twilio:video-virtual-background-processor') using project(':VirtualBackgroundProcessor')
+    }
+}
+*/
+
+include ':common', ':quickstartKotlin'
+
+
+
